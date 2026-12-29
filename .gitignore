@@ -1,3 +1,4 @@
 data/ds003626/
 data/.venv/
 __pycache__/
+role1_data_signal_processing/outputs/handoff/data/*.npz

@@ -1,0 +1,33 @@
+{
+ "condition": "inner speech",
+ "crop": null,
+ "extra_bandpass": null,
+ "max_abs_uv": null,
+ "seed": 42,
+ "test_fraction": 0.4,
+ "practice_sizes_per_class": [
+  2,
+  5,
+  10,
+  15,
+  20,
+  25
+ ],
+ "noise_snr_db": [
+  20,
+  10,
+  5,
+  0
+ ],
+ "cleaning_reports": [
+  {
+   "subject": 1,
+   "trials_in": 200,
+   "crop": null,
+   "bandpass": null,
+   "max_abs_uv": null,
+   "dropped": 0,
+   "trials_out": 200
+  }
+ ]
+}

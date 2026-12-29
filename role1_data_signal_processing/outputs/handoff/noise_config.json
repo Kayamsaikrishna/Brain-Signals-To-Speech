@@ -1,0 +1,10 @@
+{
+ "snr_db_levels": [
+  20,
+  10,
+  5,
+  0
+ ],
+ "seed": 42,
+ "how": "from src.noise import add_noise; add_noise(X_test, snr_db, seed)"
+}
